@@ -13,7 +13,9 @@ To write a Python program that accepts the string and prints the first three and
 
 ## 💻 Program
 def slice(s):
+
     print("The first 3 characters are",repr(s[:3]))
+    
     print("The last 3 characters are",repr(s[-3:]))
 
 ## Output
