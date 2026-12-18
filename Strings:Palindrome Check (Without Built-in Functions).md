@@ -13,15 +13,23 @@ To write a Python program to check whether an entered string is a palindrome or 
    * If true, print `"The entered string is palindrome"`.
    * Otherwise, print `"The entered string is not palindrome"`.
 6. Stop the program.
+   
 ## 🧾 Program
 
 a=input()
+
 rev=""
+
 for i in a:
+
     rev=i + rev
+    
 if a==rev:
+
     print("The entered string is palindrome")
+    
 else:
+
     print("The entered string is not palindrome")
 
 ## Output
