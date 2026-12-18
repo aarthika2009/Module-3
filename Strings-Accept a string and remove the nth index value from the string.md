@@ -12,9 +12,12 @@ To write a Python program that accepts the string and prints the first three and
 5. Stop the program.
 
 ## 💻 Program
+
 def slice(s):
 
+
     print("The first 3 characters are",repr(s[:3]))
+    
     
     print("The last 3 characters are",repr(s[-3:]))
 
