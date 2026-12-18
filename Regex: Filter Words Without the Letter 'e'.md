@@ -18,7 +18,9 @@ items = ['goal', 'new', 'user', 'sit', 'eat', 'dinner']
 ## 🧾 Program
 
 items=['goal','new','user','sit','eat','dinner']
+
 result=[x for x in items if 'e' not in x]
+
 print(result)
 
 ## Output
