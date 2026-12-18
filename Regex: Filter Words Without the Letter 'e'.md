@@ -1,20 +1,29 @@
 # Regex in Python: Filter Words Without the Letter 'e'
 
 ## 🎯 Aim
-To write a Python program that filters out and returns all elements from a list **that do not contain the letter `'e'`**, using **regular expressions (regex)**.
+To write a Python program For the given list, filter all elements that do not contain e.
+
+items = ['goal', 'new', 'user', 'sit', 'eat', 'dinner']
 
 ## 🧠 Algorithm
-1. Import the `re` module.
-2. Initialize an empty list `l1` to store results.
-3. Define a list of words:  
-   `items = ['goal', 'new', 'user', 'sit', 'eat', 'dinner']`
-4. Iterate through each word in the list:
-   - Use `re.search(r"e", i)` to check if the word contains `'e'`.
-   - If **not**, append the word to `l1`.
-5. Print the final filtered list.
+1. Start the program.
+2. Initialize a list `items` containing the given words (`'goal'`, `'new'`, `'user'`, `'sit'`, `'eat'`, `'dinner'`).
+3. Create an empty list `result` to store words that do not contain the letter `'e'`.
+4. For each word `x` in `items`:
+   * Check if `'e'` is not present in `x` (`'e' not in x`).
+   * If true, add `x` to `result`.
+5. Print the `result` list.
+6. Stop the program.
 
 ## 🧾 Program
-Add code here
+
+items=['goal','new','user','sit','eat','dinner']
+result=[x for x in items if 'e' not in x]
+print(result)
+
 ## Output
 
+<img width="442" height="138" alt="image" src="https://github.com/user-attachments/assets/a5feedb9-a6f6-421c-b123-91b36a97bd2f" />
+
 ## Result
+Successfully wrote a Python program to check whether the given  list, filter all elements that do not contain e.
